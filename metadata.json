@@ -351,5 +351,15 @@
     "changelog": [
       "Масштабна вичитка й правки в текстах DLC"
     ]
+  },
+  {
+    "patchVersion": "1.3.4",
+    "patcherVersion": "2.1.1",
+    "gameVersion": "1.1.33404",
+    "unityVersion": "6000.0.61f1",
+    "releaseDate": "2026-12-16",
+    "changelog": [
+      "Масштабна вичитка й правки в текстах DLC"
+    ]
   }
 ]
